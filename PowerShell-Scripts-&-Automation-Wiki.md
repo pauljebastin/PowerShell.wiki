@@ -21,32 +21,6 @@ Required modules (mentioned in individual script documentation)
 * Run the desired script: ./scriptname.ps1
 * Some scripts may require parameters. Refer to the script documentation.
 
-Available Scripts
-
-System Administration
-
-SystemInfo.ps1 – Retrieves system details and resource usage
-
-DiskCleanup.ps1 – Automates disk cleanup and optimization
-
-UserManagement.ps1 – Manages local users and groups
-
-Network & Security
-
-FirewallRules.ps1 – Configures Windows Firewall rules
-
-PortScanner.ps1 – Scans open ports on a specified network
-
-EventLogMonitor.ps1 – Monitors Windows Event Logs for security events
-
-DevOps & Automation
-
-BackupAutomation.ps1 – Automates backups for specified directories
-
-LogParser.ps1 – Extracts useful information from log files
-
-ScheduledTaskManager.ps1 – Creates and manages Windows Scheduled Tasks
-
 ### Contributing
 
 We welcome contributions! To contribute:
@@ -61,6 +35,20 @@ We welcome contributions! To contribute:
 
 If you encounter issues or have feature requests, please open an issue in the [Issues](https://github.com/yourusername/your-repo/issues) section.
 
-License
+## **Available Scripts**
+
+### System Administration
+
+SystemInfo.ps1 – Retrieves system details and resource usage
+DiskCleanup.ps1 – Automates disk cleanup and optimization
+UserManagement.ps1 – Manages local users and groups
+
+### Network & Security
+
+FirewallRules.ps1 – Configures Windows Firewall rules
+PortScanner.ps1 – Scans open ports on a specified network
+EventLogMonitor.ps1 – Monitors Windows Event Logs for security events
+
+## License
 
 This project is licensed under the MIT License.
