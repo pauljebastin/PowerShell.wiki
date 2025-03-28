@@ -14,21 +14,12 @@ Administrator privileges (if required by certain scripts)
 
 Required modules (mentioned in individual script documentation)
 
-How to Use
+### How to Use
 
-Clone the repository:
-
-git clone https://github.com/yourusername/your-repo.git
-
-Navigate to the script directory:
-
-cd your-repo
-
-Run the desired script:
-
-./scriptname.ps1
-
-Some scripts may require parameters. Refer to the script documentation.
+* Clone the repository: git clone https://github.com/yourusername/your-repo.git
+* Navigate to the script directory: cd your-repo
+* Run the desired script: ./scriptname.ps1
+* Some scripts may require parameters. Refer to the script documentation.
 
 Available Scripts
 
@@ -56,21 +47,17 @@ LogParser.ps1 – Extracts useful information from log files
 
 ScheduledTaskManager.ps1 – Creates and manages Windows Scheduled Tasks
 
-Contributing
+### Contributing
 
 We welcome contributions! To contribute:
 
-Fork the repository
+1. Fork the repository
+1. Create a new branch (git checkout -b feature-name)
+1. Commit your changes (git commit -m 'Added new feature')
+1. Push to the branch (git push origin feature-name)
+1. Open a pull request
 
-Create a new branch (git checkout -b feature-name)
-
-Commit your changes (git commit -m 'Added new feature')
-
-Push to the branch (git push origin feature-name)
-
-Open a pull request
-
-Issues & Support
+### Issues & Support
 
 If you encounter issues or have feature requests, please open an issue in the [Issues](https://github.com/yourusername/your-repo/issues) section.
 
